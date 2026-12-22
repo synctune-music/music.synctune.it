@@ -24,6 +24,8 @@ link only public repositories. When a project has a working live app or
 website, link it first and the source second, inside a
 `<div class="card-links">`.
 Update the company directory on `synctune.it` when changing branch entries.
+Studio Duo, yt2karaoke and Track2Stem have their own websites at
+`studio-duo.synctune.it`, `yt2karaoke.synctune.it` and `track2stem.synctune.it`.
 
 Keep private projects unlinked and label their availability. Do not invent
 release dates, store listings, testimonials or product screenshots.
