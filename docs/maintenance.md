@@ -66,7 +66,7 @@ page's privacy note if this behavior changes.
 ## Studio Duo logo
 
 The Studio Duo showcase uses `assets/projects/studio-duo.svg`, an unmodified
-copy of `assets/branding/studio-duo-icon.svg` from `mbianchidev/studio-duo` at
+copy of `assets/branding/studio-duo-icon.svg` from `synctune-music/studio-duo` at
 commit `bf853019806303eaadd1c179dca4c1fa8bc49286`. Keep the editable SVG and
 the supplied license in `assets/projects/licenses/studio-duo-AGPL-3.0.txt`.
 The icon has no external font or script dependency. The Synctune Music symbol
